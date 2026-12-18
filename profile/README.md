@@ -18,7 +18,7 @@
   &nbsp;&middot;&nbsp;
   <a href="https://withone.ai/changelog"><strong>Changelog</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://x.com/withoneai"><strong>X</strong></a>
+  <a href="https://x.com/onedotnew"><strong>X</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://linkedin.com/company/withoneai"><strong>LinkedIn</strong></a>
 </p>
